@@ -6,27 +6,22 @@ I'm an Information Technology graduate from **UTH (GPA 3.54/4.0)** seeking **Jav
 
 Building backend systems helps me trace root causes faster when testing — and thinking like a tester drives me to write cleaner, more reliable APIs.
 
-### 🛠 Tech Stack
+### Tech Stack
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql,redis,kafka,postman,docker,githubactions,git" alt="Tech Stack" />
 </p>
 
-- **Backend:** Java 17/21 · Spring Boot (Security, JPA, MVC) · RESTful APIs · PostgreSQL · MySQL · Redis · Kafka · Docker
-- **Testing & QA:** Test Design (BVA, RTM, STLC) · Postman/Newman · Playwright · JUnit 5 · Mockito · k6 · Jira · GitHub Actions · SonarCloud
+### Featured Projects
 
-### 🚀 Featured Projects
+| Project | Role | Key Highlights |
+| :--- | :--- | :--- |
+| [**DealWear**](https://github.com/NguyenHoangLe0701/dealwear-platform) | Backend & QA | Spring Boot microservices, JWT/RBAC Gateway, Redis, Transactional Outbox · 89 Postman tests, OWASP & k6 (50 VUs) |
+| [**RoastRush**](https://github.com/NguyenHoangLe0701/roast-rush-core) | Software Tester | 154 test cases (RTM), 21 Jira bugs, 92 Postman assertions, 77 JUnit & 15 Playwright tests, k6 Redis/Kafka load tests |
+| [**VoltNexus EV**](https://github.com/phu-boop/VoltNexus-EV-Enterprise-Ecosystem) | Team Project | Event-driven EV microservices with Apache Kafka, multi-tenant architecture & AI demand forecasting |
+| [**Simple-WebRTC**](https://github.com/NguyenHoangLe0701/Simple-WebRTC) | Backend & Fullstack | Real-time chat & peer-to-peer video call built with Spring Boot, WebSocket signaling, WebRTC & React |
 
-- **[DealWear](https://github.com/NguyenHoangLe0701/dealwear-platform)** — *Fashion E-Commerce & Affiliate Microservices* `(Backend & QA)`  
-  Built Spring Boot microservices with JWT/RBAC API Gateway, Redis rate limiting & token blacklist, Transactional Outbox, and GitHub Actions CI/CD; verified with 89 Postman test cases, OWASP security checks, and k6 load testing (50 VUs).
-- **[RoastRush](https://github.com/NguyenHoangLe0701/roast-rush-core)** — *Flash-Sale Coffee Microservices Platform* `(Software Tester)`  
-  Designed & executed 154 test cases with RTM, logged 21 Jira bugs (4 Critical), built 92 Postman assertions, 77 JUnit 5/Mockito & 15 Playwright tests, and uncovered Redis/Kafka failure bugs under k6 load testing.
-- **[VoltNexus EV Ecosystem](https://github.com/phu-boop/VoltNexus-EV-Enterprise-Ecosystem)** — *Enterprise EV Management Platform* `(Team Project)`  
-  Event-driven microservices ecosystem for electric vehicle management featuring Apache Kafka messaging, multi-tenant architecture, and AI-powered demand forecasting.
-- **[Simple-WebRTC](https://github.com/NguyenHoangLe0701/Simple-WebRTC)** — *Real-Time Chat & Video Call Platform* `(Backend & Fullstack)`  
-  Real-time messaging and peer-to-peer video call platform built with Spring Boot, WebSocket signaling, WebRTC, and React.
-
-### 📊 GitHub Stats
+### GitHub Stats
 
 <p align="left">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=NguyenHoangLe0701&show_icons=true&theme=radical" alt="GitHub Stats" />
