@@ -1,10 +1,23 @@
-# 👋 Hi, I'm Nguyễn Hoàng Lê
+<h1 align="center">Hi 👋, I'm Nguyễn Hoàng Lê</h1>
 
-**Java Backend & Software Tester (QA) Intern** • Java • Spring Boot • REST APIs • PostgreSQL • Automated & API Testing
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Java+Backend+%26+Software+Tester+(QA)+Intern;Spring+Boot+%26+Microservices+Developer;API%2C+Automation+%26+Load+Testing+Enthusiast;Skadoosh!+Crafting+Reliable+Software" alt="Typing SVG" />
+</p>
 
-I'm an Information Technology graduate from **UTH (GPA 3.54/4.0)** seeking **Java Backend** or **Software Tester / QA** internship opportunities. I enjoy designing secure, fault-tolerant **Java / Spring Boot** microservices and ensuring software quality through structured **manual, API, automation, security, and load testing**.
+<table>
+  <tr>
+    <td width="58%" align="left">
+      <strong>Hello there!</strong> I'm <strong>Nguyễn Hoàng Lê</strong>, an Information Technology graduate from <strong>UTH (GPA 3.54/4.0)</strong>, seeking <strong>Java Backend</strong> or <strong>Software Tester / QA</strong> internship opportunities. I enjoy designing secure, fault-tolerant <strong>Java / Spring Boot</strong> microservices and ensuring software quality through structured <strong>manual, API, automation, security, and load testing</strong>.
+      <br /><br />
+      Building backend systems helps me trace root causes faster when testing — and thinking like a tester drives me to write cleaner, more reliable APIs.
+    </td>
+    <td width="42%" align="center">
+      <img src="https://media1.giphy.com/media/cGxeUoj6hPx29kKelk/giphy.gif" width="100%" alt="Po - Kung Fu Panda" />
+    </td>
+  </tr>
+</table>
 
-Building backend systems helps me trace root causes faster when testing — and thinking like a tester drives me to write cleaner, more reliable APIs.
+<h3 align="center"><i>“There is no secret ingredient. It’s just you.” — Po, Kung Fu Panda</i></h3>
 
 ### Tech Stack
 
