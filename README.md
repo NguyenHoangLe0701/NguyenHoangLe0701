@@ -10,7 +10,7 @@
 
 Building backend systems helps me trace root causes faster when testing — and thinking like a tester drives me to write cleaner, more reliable APIs.
 
-<br />
+<br clear="all" />
 
 <h3 align="center"><i>“There is no secret ingredient. It’s just you.” — Po, Kung Fu Panda</i></h3>
 
