@@ -44,4 +44,19 @@
 
 ---
 
-📫 **Open to Internships (Ho Chi Minh City):** [nguyenhoangle070105@gmail.com](mailto:nguyenhoangle070105@gmail.com)
+<h3 align="center">🐼 Connect With Me</h3>
+
+<p align="center">
+  <a href="mailto:nguyenhoangle070105@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://github.com/NguyenHoangLe0701"><img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
+
+<h3 align="center">👀 Profile Views</h3>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=NguyenHoangLe0701&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+</p>
+
+<p align="center">
+  Created with 🖤 by <a href="https://github.com/NguyenHoangLe0701">NguyenHoangLe0701</a>
+</p>
