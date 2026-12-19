@@ -32,6 +32,7 @@ Building backend systems helps me trace root causes faster when testing — and 
   <img src="./assets/sonarcloud.svg" height="48" alt="SonarCloud" />
   <img src="./assets/antigravity.svg" height="48" alt="Antigravity" />
   <img src="./assets/gemini.svg" height="48" alt="Gemini" />
+  <img src="./assets/claude.svg" height="48" alt="Claude" />
 </p>
 
 ### Featured Projects
