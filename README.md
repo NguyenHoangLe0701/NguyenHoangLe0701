@@ -45,7 +45,7 @@
 ---
 
 <h3 align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Dragon.png" width="32" alt="Connect" /> Connect With Me
+  <img src="https://media.tenor.com/taqSRWFOkaQAAAAM/kung-fu-panda.gif" height="28" alt="Po" /> Connect With Me
 </h3>
 
 <p align="center">
@@ -56,7 +56,7 @@
 <br />
 
 <h3 align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="32" alt="Profile Views" /> Profile Views
+  <img src="https://raw.githubusercontent.com/lhl/pusheen-stickers/master/gif/pusheen/144884865685780.gif" height="32" alt="Profile Views" /> Profile Views
 </h3>
 
 <p align="center">
@@ -66,5 +66,5 @@
 <br />
 
 <p align="center">
-  Created with <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Purple%20Heart.png" width="20" alt="heart" /> by <a href="https://github.com/NguyenHoangLe0701">NguyenHoangLe0701</a>
+  Created with 🖤 by <a href="https://github.com/NguyenHoangLe0701">NguyenHoangLe0701</a>
 </p>
