@@ -9,7 +9,8 @@ Building backend systems helps me trace root causes faster when testing — and 
 ### Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql,redis,kafka,postman,docker,githubactions,git" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=java,spring,ts,react,postgres,mysql,redis,kafka,postman,docker,githubactions,git" height="48" alt="Tech Stack" />
+  <img src="./assets/sonarcloud.svg" height="48" alt="SonarCloud" />
 </p>
 
 ### Featured Projects
