@@ -24,6 +24,9 @@
 <p align="left">
   <img src="https://skillicons.dev/icons?i=java,spring,ts,react,postgres,mysql,redis,kafka,postman,docker,githubactions,git" height="48" alt="Tech Stack" />
   <img src="./assets/sonarcloud.svg" height="48" alt="SonarCloud" />
+  <img src="./assets/antigravity.svg" height="48" alt="Antigravity" />
+  <img src="./assets/gemini.svg" height="48" alt="Gemini" />
+  <img src="./assets/claude.svg" height="48" alt="Claude" />
 </p>
 
 ### Featured Projects
