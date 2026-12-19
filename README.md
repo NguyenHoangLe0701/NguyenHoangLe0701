@@ -31,4 +31,4 @@ Building backend systems helps me trace root causes faster when testing — and 
 
 ---
 
-📫 **Open to Internships (Ho Chi Minh City):** [nguyenhoangle070105@gmail.com](mailto:nguyenhoangle070105@gmail.com) · [Portfolio](https://profile-snowy-delta.vercel.app/)
+📫 **Open to Internships (Ho Chi Minh City):** [nguyenhoangle070105@gmail.com](mailto:nguyenhoangle070105@gmail.com)
