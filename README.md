@@ -44,19 +44,27 @@
 
 ---
 
-<h3 align="center">🐼 Connect With Me</h3>
+<h3 align="center">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Dragon.png" width="32" alt="Connect" /> Connect With Me
+</h3>
 
 <p align="center">
   <a href="mailto:nguyenhoangle070105@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="https://github.com/NguyenHoangLe0701"><img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/NguyenHoangLe0701"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<h3 align="center">👀 Profile Views</h3>
+<br />
+
+<h3 align="center">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="32" alt="Profile Views" /> Profile Views
+</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=NguyenHoangLe0701&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
 </p>
 
+<br />
+
 <p align="center">
-  Created with 🖤 by <a href="https://github.com/NguyenHoangLe0701">NguyenHoangLe0701</a>
+  Created with <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Purple%20Heart.png" width="20" alt="heart" /> by <a href="https://github.com/NguyenHoangLe0701">NguyenHoangLe0701</a>
 </p>
