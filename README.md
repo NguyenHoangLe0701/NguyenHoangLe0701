@@ -6,7 +6,7 @@
 
 <img align="right" width="390" src="https://media1.giphy.com/media/cGxeUoj6hPx29kKelk/giphy.gif" alt="Po - Kung Fu Panda" />
 
-**Hello there!** I'm **Nguyễn Hoàng Lê**, an Information Technology graduate from **UTH (GPA 3.54/4.0)**, seeking **Java Backend** or **Software Tester / QA** internship opportunities. I enjoy designing secure, fault-tolerant **Java / Spring Boot** microservices and ensuring software quality through structured **manual, API, automation, security, and load testing**.
+**Hello there!** I'm **Nguyễn Hoàng Lê**, a recent Information Technology graduate (**GPA 3.54/4.0**), seeking **Java Backend** or **Software Tester / QA** internship opportunities. I enjoy designing secure, fault-tolerant **Java / Spring Boot** microservices and ensuring software quality through structured **manual, API, automation, security, and load testing**.
 
 Building backend systems helps me trace root causes faster when testing — and thinking like a tester drives me to write cleaner, more reliable APIs.
 
